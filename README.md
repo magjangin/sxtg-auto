@@ -1,3 +1,5 @@
+[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
+
 # SXTG Auto
 
 `SXTG Auto`는 **Sixtar Gate STARTRAIL**에서 사용하는 MelonLoader 오토플레이 모드입니다.
