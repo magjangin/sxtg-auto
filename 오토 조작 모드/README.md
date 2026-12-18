@@ -1,3 +1,5 @@
+[한국어](../오토%20조작%20모드/README.md) · [English](../오토%20조작%20모드-en/README.md) · [日本語](../오토%20조작%20모드-ja/README.md) · [简体中文](../오토%20조작%20모드-zh-CN/README.md)
+
 # ScoreBlacker
 
 Sixtar Gate STARTRAIL 게임용 MelonLoader 모드로, 스코어 시스템을 분석하고 조작하는 도구입니다.

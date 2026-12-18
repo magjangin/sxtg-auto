@@ -1,6 +1,6 @@
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
 
-> This is a translation of the Korean README. Linked documents are written in Korean.
+> This is a translation of the Korean README.
 
 # SXTG Auto
 
@@ -43,7 +43,7 @@ If you use `build.bat`, it builds and copies the file in one step.
 
 ## Documentation
 
-- [Autoplay implementation guide](./%EC%98%A4%ED%86%A0%20%EC%A1%B0%EC%9E%91%20%EB%AA%A8%EB%93%9C/AUTOPLAY_GUIDE.md)
+- [Autoplay implementation guide](./오토%20조작%20모드-en/AUTOPLAY_GUIDE.md)
 
 ## Notes
 

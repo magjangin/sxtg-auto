@@ -1,6 +1,6 @@
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
 
-> この文書は韓国語 README の翻訳です。リンク先のドキュメントは韓国語で書かれています。
+> この文書は韓国語 README の翻訳です。
 
 # SXTG Auto
 
@@ -43,7 +43,7 @@
 
 ## ドキュメント
 
-- [オートプレイ実装ガイド](./%EC%98%A4%ED%86%A0%20%EC%A1%B0%EC%9E%91%20%EB%AA%A8%EB%93%9C/AUTOPLAY_GUIDE.md)
+- [オートプレイ実装ガイド](./오토%20조작%20모드-ja/AUTOPLAY_GUIDE.md)
 
 ## 注意事項
 

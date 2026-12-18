@@ -1,3 +1,5 @@
+[한국어](../오토%20조작%20모드/AUTOPLAY_GUIDE.md) · [English](../오토%20조작%20모드-en/AUTOPLAY_GUIDE.md) · [日本語](../오토%20조작%20모드-ja/AUTOPLAY_GUIDE.md) · [简体中文](../오토%20조작%20모드-zh-CN/AUTOPLAY_GUIDE.md)
+
 # 오토플레이(AutoPlay) 시스템 가이드
 
 ## 개요
